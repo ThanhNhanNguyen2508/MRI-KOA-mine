@@ -1,0 +1,2 @@
+epoch,train_loss,train_accuracy,val_loss,val_accuracy,val_balanced_accuracy,val_macro_f1,val_weighted_f1,val_quadratic_kappa,encoder_lr,head_lr,seconds,global_step
+1,1.8118096192677815,0.0,1.6310481230417888,0.3333333333333333,0.2,0.1,0.16666666666666666,0.0,9.079744705903221e-05,0.00030265815686344083,0.5159921646118164,3

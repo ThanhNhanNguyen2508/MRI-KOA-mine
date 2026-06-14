@@ -1,0 +1,35 @@
+{
+  "model_config": {
+    "volume_size": [
+      24,
+      32,
+      32
+    ],
+    "patch_size": [
+      12,
+      16,
+      16
+    ],
+    "encoder_dim": 192,
+    "encoder_depth": 2,
+    "drop_path_rate": 0.1,
+    "mamba_backend": "auto"
+  },
+  "encoder_backend": "fallback",
+  "num_patches": 8,
+  "grid_size": [
+    2,
+    2,
+    2
+  ],
+  "train_samples": 4,
+  "val_samples": 4,
+  "test_samples": 4,
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

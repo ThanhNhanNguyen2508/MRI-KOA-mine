@@ -1,0 +1,18 @@
+# Train-from-scratch — runtime dependencies
+# Install with: pip install -r requirements.txt
+
+# Core deep learning
+torch>=2.0.0
+numpy>=1.24
+
+# Data loading / metrics
+pandas>=1.5
+scikit-learn>=1.2
+tqdm>=4.64
+
+# ── Optional: True Mamba (required for official experiments) ──────────────────
+# mamba_ssm and causal_conv1d require Linux + CUDA.
+# Without them the pipeline raises RuntimeError unless --allow-debug-fallback
+# or --synthetic is passed.  Install on Kaggle/Linux:
+#
+#   pip install mamba-ssm causal-conv1d
